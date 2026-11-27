@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="IlRegnoDorato.Application/IlRegnoDorato.Application.csproj" />
+  <Project Path="IlRegnoDorato.Domain/IlRegnoDorato.Domain.csproj" />
+  <Project Path="IlRegnoDorato.Infrastructure/IlRegnoDorato.Infrastructure.csproj" />
+  <Project Path="IlRegnoDorato.Tests/IlRegnoDorato.Tests.csproj" />
+  <Project Path="IlRegnoDorato.Web/IlRegnoDorato.Web.csproj" />
+</Solution>
