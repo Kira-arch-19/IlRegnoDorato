@@ -12,7 +12,9 @@ public class Dog
     // ==========================================
 
     public Guid Id { get; private set; }
+    public Guid? FatherId { get; private set; }
 
+    public Guid? MotherId { get; private set; }
     public string? Name { get; private set; }
 
     public string Breed { get; private set; }
